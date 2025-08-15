@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveEasy - Premium Car Rental Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">DriveEasy</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#fleet">Fleet</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium Car Rental Service</h1>
+                <p>Experience the freedom of driving with our wide selection of premium vehicles. Book now and start your journey with confidence.</p>
+                <a href="#booking" class="btn-primary">Book Your Car Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <h2>Book Your Rental Car</h2>
+            <form class="booking-form">
+                <div class="form-group">
+                    <label for="pickup-location">Pickup Location</label>
+                    <select id="pickup-location">
+                        <option>Select Location</option>
+                        <option>Airport Terminal</option>
+                        <option>Downtown Office</option>
+                        <option>Hotel Pickup</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="pickup-date">Pickup Date</label>
+                    <input type="date" id="pickup-date">
+                </div>
+                <div class="form-group">
+                    <label for="return-date">Return Date</label>
+                    <input type="date" id="return-date">
+                </div>
+                <div class="form-group">
+                    <label for="car-type">Car Type</label>
+                    <select id="car-type">
+                        <option>Any Type</option>
+                        <option>Economy</option>
+                        <option>Compact</option>
+                        <option>SUV</option>
+                        <option>Luxury</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn-primary">Search Cars</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>We provide comprehensive car rental solutions for all your travel needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Daily Rentals</h3>
+                    <p>Flexible daily rental options with competitive rates. Perfect for short trips and city exploration.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📅</div>
+                    <h3>Long-term Rentals</h3>
+                    <p>Extended rental periods with special discounts. Ideal for business trips and extended stays.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Airport Pickup</h3>
+                    <p>Convenient airport pickup and drop-off service. Start your journey right from the terminal.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Delivery</h3>
+                    <p>We deliver your rental car directly to your hotel. Maximum convenience for your travels.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support and roadside assistance. We're here when you need us.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>We guarantee the best prices in the market. Find a better deal? We'll match it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Fleet</h2>
+                <p>Choose from our diverse range of well-maintained vehicles</p>
+            </div>
+            <div class="fleet-grid">
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/economy-car.jpg" alt="Economy Car">
+                    </div>
+                    <div class="car-info">
+                        <h3>Economy Class</h3>
+                        <div class="car-features">
+                            <span>5 Seats</span>
+                            <span>Manual</span>
+                            <span>AC</span>
+                        </div>
+                        <div class="car-price">$25/day</div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/compact.jpg" alt="Compact Car">
+                    </div>
+                    <div class="car-info">
+                        <h3>Compact Class</h3>
+                        <div class="car-features">
+                            <span>5 Seats</span>
+                            <span>Auto</span>
+                            <span>AC</span>
+                        </div>
+                        <div class="car-price">$35/day</div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/suv.jpg" alt="SUV">
+                    </div>
+                    <div class="car-info">
+                        <h3>SUV Class</h3>
+                        <div class="car-features">
+                            <span>7 Seats</span>
+                            <span>Auto</span>
+                            <span>4WD</span>
+                        </div>
+                        <div class="car-price">$65/day</div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/luxury.jpg" alt="Luxury Car">
+                    </div>
+                    <div class="car-info">
+                        <h3>Luxury Class</h3>
+                        <div class="car-features">
+                            <span>5 Seats</span>
+                            <span>Auto</span>
+                            <span>Premium</span>
+                        </div>
+                        <div class="car-price">$95/day</div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/minivan.jpg" alt="Minivan">
+                    </div>
+                    <div class="car-info">
+                        <h3>Minivan</h3>
+                        <div class="car-features">
+                            <span>8 Seats</span>
+                            <span>Auto</span>
+                            <span>Family</span>
+                        </div>
+                        <div class="car-price">$55/day</div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/convertible.jpg" alt="Convertible">
+                    </div>
+                    <div class="car-info">
+                        <h3>Convertible</h3>
+                        <div class="car-features">
+                            <span>4 Seats</span>
+                            <span>Auto</span>
+                            <span>Sporty</span>
+                        </div>
+                        <div class="car-price">$85/day</div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose DriveEasy?</h2>
+                <p>We're committed to providing the best car rental experience</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Quality Vehicles</h3>
+                    <p>All our vehicles are regularly maintained and inspected to ensure your safety and comfort.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💵</div>
+                    <h3>Competitive Prices</h3>
+                    <p>We offer transparent pricing with no hidden fees. Get the best value for your money.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <h3>Easy Booking</h3>
+                    <p>Simple online booking process. Reserve your car in just a few clicks.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Insured</h3>
+                    <p>Comprehensive insurance coverage and secure payment processing for peace of mind.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Fast Service</h3>
+                    <p>Quick pickup and return process. Get on the road faster with our efficient service.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌟</div>
+                    <h3>Premium Experience</h3>
+                    <p>Exceptional customer service and premium amenities for an unforgettable journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Read what our satisfied customers have to say about their experience</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <blockquote>"Excellent service! The car was clean, comfortable, and the booking process was incredibly smooth. Highly recommended!"</blockquote>
+                    </div>
+                    <div class="customer-info">
+                        <div class="customer-avatar">JS</div>
+                        <div class="customer-details">
+                            <strong>John Smith</strong>
+                            <div>Business Traveler</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <blockquote>"Great prices and amazing customer service. The team went above and beyond to accommodate our needs."</blockquote>
+                    </div>
+                    <div class="customer-info">
+                        <div class="customer-avatar">MJ</div>
+                        <div class="customer-details">
+                            <strong>Maria Johnson</strong>
+                            <div>Family Vacation</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <blockquote>"The luxury car was in perfect condition and made our special occasion even more memorable. Thank you!"</blockquote>
+                    </div>
+                    <div class="customer-info">
+                        <div class="customer-avatar">RW</div>
+                        <div class="customer-details">
+                            <strong>Tony Stark</strong>
+                            <div>Special Event</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <blockquote>"Professional staff and reliable vehicles. I've used their service multiple times and it's always been fantastic."</blockquote>
+                    </div>
+                    <div class="customer-info">
+                        <div class="customer-avatar">SD</div>
+                        <div class="customer-details">
+                            <strong>Peter Parker</strong>
+                            <div>Regular Customer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>About DriveEasy</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted Car Rental Partner</h3>
+                    <p>With over 15 years of experience in the car rental industry, DriveEasy has established itself as a leading provider of premium vehicle rental services. We pride ourselves on offering a diverse fleet of well-maintained cars, competitive pricing, and exceptional customer service.</p>
+                    
+                    <h4>Our Mission</h4>
+                    <p>To provide reliable, affordable, and convenient car rental solutions that exceed our customers' expectations while ensuring their safety and satisfaction throughout their journey.</p>
+                    
+                    <h4>Our Vision</h4>
+                    <p>To become the most trusted and preferred car rental service provider, known for innovation, quality, and customer-centric approach.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>10,000+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Vehicles in Fleet</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Years of Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>25+</h3>
+                        <p>Locations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our car rental services</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>What documents do I need to rent a car?</h3>
+                    <p>You need a valid driver's license, credit card, and a government-issued ID. International customers may need an International Driving Permit.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is the minimum age to rent a car?</h3>
+                    <p>The minimum age is 21 years old. Drivers under 25 may be subject to additional fees.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I modify or cancel my reservation?</h3>
+                    <p>Yes, you can modify or cancel your reservation up to 24 hours before pickup without penalty.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is insurance included?</h3>
+                    <p>Basic insurance is included with all rentals. Additional coverage options are available for purchase.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer one-way rentals?</h3>
+                    <p>Yes, we offer one-way rentals between select locations. Additional fees may apply.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our team for any questions or special requests</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+92333-8879642</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>info@driveeasy.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Address</h4>
+                        <p>123 Main Street<br>Downtown<br>Lahore</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 8:00 PM<br>Saturday - Sunday: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option>General Inquiry</option>
+                                <option>Booking Question</option>
+                                <option>Complaint</option>
+                                <option>Feedback</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DriveEasy</h3>
+                    <p>Your trusted partner for premium car rental services. Experience the freedom of driving with confidence and comfort.</p>
+                    <div class="social-links">
+                          <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                          <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                          <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                          <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#fleet">Our Fleet</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Daily Rentals</a></li>
+                        <li><a href="#">Long-term Rentals</a></li>
+                        <li><a href="#">Airport Pickup</a></li>
+                        <li><a href="#">Hotel Delivery</a></li>
+                        <li><a href="#">Corporate Rentals</a></li>
+                        <li><a href="#">Wedding Cars</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Support</h3>
+                    <ul>
+                        <li>📞 Phone: +92333-8879642</li>
+                        <li>✉️ Email: info@driveeasy.com</li>
+                        <li>📍 Address: 123 Main St, Downtown, Lahore</li>
+                        <li>🕒 24/7 Emergency Support</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Rental Agreement</a></li>
+                        <li><a href="#">Insurance Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DriveEasy Car Rental. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
